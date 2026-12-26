@@ -1,0 +1,2 @@
+/:catId /category.html 200
+/:catId/ /category.html 200
