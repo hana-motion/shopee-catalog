@@ -1,6 +1,6 @@
 {
   "siteName": "Shopee-Catalog",
-  "updatedAt": "26 ธ.ค. 2569 · 23:04 น.",
+  "updatedAt": "26 ธ.ค. 2569 · 23:05 น.",
   "categories": [
     {
       "id": "ev-car",
@@ -32,6 +32,22 @@
     }
   ],
   "products": [
+    {
+      "id": "4005411893",
+      "catId": "home-minimal",
+      "subcat": "ทั่วไป",
+      "title": "[IKEAแท้100%] โต๊ะทำงาน LINNMON 100x60cm. สไลต์มินิมอล",
+      "price": 1259,
+      "originalPrice": 2500,
+      "sold": 20000,
+      "rating": 4.9,
+      "pinned": false,
+      "voucher": "",
+      "note": "",
+      "image": "https://down-th.img.susercontent.com/file/th-11134207-81ztm-mi7engur4a9w65",
+      "url": "https://shopee.co.th/p-i.77963485.4005411893",
+      "updated": "Sat Dec 26 2026 07:00:00 GMT+0700 (เวลาอินโดจีน)"
+    },
     {
       "id": "21545445252",
       "catId": "ev-car",
