@@ -1,6 +1,6 @@
 {
   "siteName": "Shopee-Catalog",
-  "updatedAt": "26 ธ.ค. 2569 · 23:07 น.",
+  "updatedAt": "26 ธ.ค. 2569 · 23:08 น.",
   "categories": [
     {
       "id": "ev-car",
@@ -32,6 +32,22 @@
     }
   ],
   "products": [
+    {
+      "id": "41013658839",
+      "catId": "home-minimal",
+      "subcat": "ทั่วไป",
+      "title": "BKK Furniture ชั้นวางของ 5 ชั้นมีประตู สูง180 รุ่น EASY01",
+      "price": 949,
+      "originalPrice": 1499,
+      "sold": 2000,
+      "rating": 4.6,
+      "pinned": false,
+      "voucher": "",
+      "note": "",
+      "image": "https://down-th.img.susercontent.com/file/th-11134207-7ra0t-mdijw1bbmg7214",
+      "url": "https://shopee.co.th/p-i.47269013.41013658839",
+      "updated": "Sat Dec 26 2026 07:00:00 GMT+0700 (เวลาอินโดจีน)"
+    },
     {
       "id": "19962201612",
       "catId": "home-minimal",
