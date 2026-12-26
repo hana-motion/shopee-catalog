@@ -33,6 +33,22 @@
   ],
   "products": [
     {
+      "id": "28973531130",
+      "catId": "home-minimal",
+      "subcat": "ของใช้ในบ้าน",
+      "title": "YTL พร้อมส่ง！！จักรเย็บผ้ามือถือ จักรเย็บผ้ามินิ ขนาดพกพา จักรเย็บผ้าแบบพกพา",
+      "price": 99,
+      "originalPrice": 199,
+      "sold": 500,
+      "rating": 4.8,
+      "pinned": true,
+      "voucher": "พร้อมส่ง",
+      "note": "ขนาดพกพา ใช้งานง่าย เหมาะติดบ้าน",
+      "image": "https://down-th.img.susercontent.com/file/sg-11134201-7ra3h-m50uv4mduj5sd3",
+      "url": "https://s.shopee.co.th/9ARH0rZq52",
+      "updated": "26 ธ.ค."
+    },
+    {
       "id": "demo-1",
       "catId": "ev-car",
       "subcat": "ไฟฟ้า / ชาร์จ",
