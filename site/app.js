@@ -85,7 +85,7 @@
   const isFileProtocol = location.protocol === "file:";
   const getHomeUrl = () => (isFileProtocol ? "index.html" : "/");
   const getCategoryUrl = (id) =>
-    isFileProtocol ? `category.html?c=${encodeURIComponent(id)}` : `/${encodeURIComponent(id)}/`;
+    isFileProtocol ? `category.html?c=${encodeURIComponent(id)}` : `/c/${encodeURIComponent(id)}`;
 
   function detectCategoryIdFromUrl() {
     const params = new URLSearchParams(location.search);
@@ -94,8 +94,9 @@
 
     const segments = location.pathname.split("/").filter(Boolean);
     if (!segments.length) return null;
+    if (segments[0] === "c" && segments[1]) return decodeURIComponent(segments[1]);
     const first = decodeURIComponent(segments[0]);
-    if (first === "index.html" || first === "category.html") return null;
+    if (first === "index.html" || first === "category.html" || first === "category") return null;
     return first;
   }
 
