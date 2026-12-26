@@ -1,6 +1,6 @@
 {
   "siteName": "Shopee-Catalog",
-  "updatedAt": "26 ธ.ค. 2569 · 23:08 น.",
+  "updatedAt": "26 ธ.ค. 2569 · 23:24 น.",
   "categories": [
     {
       "id": "ev-car",
@@ -32,6 +32,22 @@
     }
   ],
   "products": [
+    {
+      "id": "29511397544",
+      "catId": "home-minimal",
+      "subcat": "ทั่วไป",
+      "title": "ALOVE โต๊ะอาหาร โต๊ะกินข้าวหินอ่อนเทียม 120/140/160CM แผ่นหินหนา 12 ซม ขาเหล็กสีดำทอง ชุดร้านอาหารสุดหรู",
+      "price": 1436,
+      "originalPrice": 0,
+      "sold": 4000,
+      "rating": 4.2,
+      "pinned": false,
+      "voucher": "",
+      "note": "",
+      "image": "https://down-th.img.susercontent.com/file/th-11134207-81ztg-msck9o6n46bk21",
+      "url": "https://s.shopee.co.th/an_redir?origin_link=https%3A%2F%2Fshopee.co.th%2Fp-i.288686371.29511397544&affiliate_id=15389500075&sub_id=shopee-catalog",
+      "updated": "Sat Dec 26 2026 07:00:00 GMT+0700 (เวลาอินโดจีน)"
+    },
     {
       "id": "41013658839",
       "catId": "home-minimal",
