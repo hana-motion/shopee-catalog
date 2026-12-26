@@ -1,6 +1,6 @@
 {
   "siteName": "Shopee-Catalog",
-  "updatedAt": "26 ธ.ค. 2569 · 22:49 น.",
+  "updatedAt": "26 ธ.ค. 2569 · 23:04 น.",
   "categories": [
     {
       "id": "ev-car",
@@ -32,6 +32,38 @@
     }
   ],
   "products": [
+    {
+      "id": "21545445252",
+      "catId": "ev-car",
+      "subcat": "ทั่วไป",
+      "title": "[ เซรั่มสิว ] D.Dee Serum รักษาสิว รอยสิว ลดสิว สิวอุดตัน สิวอักเสบ ลดรอยสิว",
+      "price": 359,
+      "originalPrice": 950,
+      "sold": 10000,
+      "rating": 4.9,
+      "pinned": false,
+      "voucher": "",
+      "note": "",
+      "image": "https://down-th.img.susercontent.com/file/th-11134207-81ztd-mnv6k8oijfnm9f",
+      "url": "https://shopee.co.th/p-i.774281551.21545445252",
+      "updated": "Sat Dec 26 2026 07:00:00 GMT+0700 (เวลาอินโดจีน)"
+    },
+    {
+      "id": "40301113839",
+      "catId": "ev-car",
+      "subcat": "ทั่วไป",
+      "title": "D.Dee Anti-Acne Advanced Spot Gel (8g) ดีดี เจลแต้มสิวคุณหมอ",
+      "price": 205,
+      "originalPrice": 0,
+      "sold": 379,
+      "rating": 4,
+      "pinned": false,
+      "voucher": "",
+      "note": "",
+      "image": "https://down-th.img.susercontent.com/file/sg-11134201-825ad-mx4w6f348lqqc2",
+      "url": "https://shopee.co.th/p-i.252082342.40301113839",
+      "updated": "Sat Dec 26 2026 07:00:00 GMT+0700 (เวลาอินโดจีน)"
+    },
     {
       "id": "28973531130",
       "catId": "home-minimal",
