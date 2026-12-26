@@ -1,0 +1,116 @@
+{
+  "siteName": "Shopee-Catalog",
+  "updatedAt": "26 ธ.ค. 2569 · 21:30 น.",
+  "categories": [
+    {
+      "id": "ev-car",
+      "name": "ของแต่งรถ & อุปกรณ์ในรถ",
+      "group": "ยานยนต์",
+      "emoji": "🚗",
+      "description": "คัดเฉพาะของตรงรุ่น ยอดขายดี รีวิวแน่น พรม 3D เครื่องชาร์จ ที่วางมือถือ"
+    },
+    {
+      "id": "desk-setup",
+      "name": "จัดโต๊ะคอม & แกดเจ็ต",
+      "group": "ไอที & ทำงาน",
+      "emoji": "💻",
+      "description": "ไฟหน้าจอ แขนจับจอ คีย์บอร์ดไร้สาย ฮับ USB-C และของจัดระเบียบโต๊ะ"
+    },
+    {
+      "id": "home-minimal",
+      "name": "ของใช้ในบ้าน มินิมอล",
+      "group": "บ้าน & ไลฟ์สไตล์",
+      "emoji": "🏠",
+      "description": "กล่องจัดระเบียบ ไฟเซ็นเซอร์ และของใช้ประจำวันที่คุ้มราคา"
+    },
+    {
+      "id": "mobile-charge",
+      "name": "หัวชาร์จเร็ว & อุปกรณ์มือถือ",
+      "group": "ไอที & ทำงาน",
+      "emoji": "⚡",
+      "description": "หัวชาร์จ GaN พาวเวอร์แบงค์ MagSafe สายชาร์จถัก มี มอก."
+    }
+  ],
+  "products": [
+    {
+      "id": "demo-1",
+      "catId": "ev-car",
+      "subcat": "ไฟฟ้า / ชาร์จ",
+      "title": "เครื่องชาร์จรถยนต์ไฟฟ้า 7kW Wallbox Type 2 มีจอ LED ปรับกระแสได้ พร้อมสาย 5 เมตร",
+      "price": 8990,
+      "originalPrice": 12900,
+      "sold": 420,
+      "rating": 4.9,
+      "pinned": true,
+      "voucher": "โค้ดลด ฿500",
+      "note": "ร้านส่งจากไทย รับประกัน 1 ปี เหมาะติดบ้าน",
+      "image": "",
+      "url": "https://shopee.co.th/",
+      "updated": "26 ธ.ค."
+    },
+    {
+      "id": "demo-2",
+      "catId": "ev-car",
+      "subcat": "ภายใน",
+      "title": "พรมปูพื้นรถยนต์ TPE 3D ตรงรุ่น กันน้ำ ไม่มีกลิ่น ขอบยกสูง ล้างง่าย",
+      "price": 1290,
+      "originalPrice": 1890,
+      "sold": 1350,
+      "rating": 4.9,
+      "pinned": true,
+      "voucher": "ส่งฟรี",
+      "note": "เข้ารูปพอดีเป๊ะ ไม่มีกลิ่นยาง",
+      "image": "",
+      "url": "https://shopee.co.th/",
+      "updated": "26 ธ.ค."
+    },
+    {
+      "id": "demo-3",
+      "catId": "desk-setup",
+      "subcat": "ไฟ & แสง",
+      "title": "โคมไฟแขวนหน้าจอ Monitor Light Bar ปรับสีได้ 3 ระดับ มีรีโมทไร้สาย ถนอมสายตา",
+      "price": 790,
+      "originalPrice": 1290,
+      "sold": 3200,
+      "rating": 4.9,
+      "pinned": true,
+      "voucher": "โค้ดลด 10%",
+      "note": "ไม่สะท้อนจอ โต๊ะคอมดูโปรขึ้นทันที",
+      "image": "",
+      "url": "https://shopee.co.th/",
+      "updated": "26 ธ.ค."
+    },
+    {
+      "id": "demo-4",
+      "catId": "home-minimal",
+      "subcat": "ไฟแต่งห้อง",
+      "title": "ไฟเซ็นเซอร์ติดผนังไร้สาย แม่เหล็กถอดชาร์จได้ แสงวอร์มไวท์ ติดตู้เสื้อผ้า/ทางเดิน",
+      "price": 119,
+      "originalPrice": 249,
+      "sold": 9800,
+      "rating": 4.9,
+      "pinned": true,
+      "voucher": "ขายดี",
+      "note": "ติดง่ายไม่ต้องเจาะ ชาร์จครั้งเดียวอยู่ได้นาน",
+      "image": "",
+      "url": "https://shopee.co.th/",
+      "updated": "26 ธ.ค."
+    },
+    {
+      "id": "demo-5",
+      "catId": "mobile-charge",
+      "subcat": "หัวชาร์จ GaN",
+      "title": "หัวชาร์จเร็ว GaN 65W 3 พอร์ต (2 Type-C + 1 USB-A) ชาร์จโน้ตบุ๊กและมือถือพร้อมกัน มี มอก.",
+      "price": 549,
+      "originalPrice": 990,
+      "sold": 6700,
+      "rating": 4.9,
+      "pinned": true,
+      "voucher": "โค้ดลด 20%",
+      "note": "ตัวเดียวจบ พกไปเที่ยวไม่ต้องพกหลายหัว",
+      "image": "",
+      "url": "https://shopee.co.th/",
+      "updated": "26 ธ.ค."
+    }
+  ]
+}
