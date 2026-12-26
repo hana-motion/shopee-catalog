@@ -1,6 +1,6 @@
 {
   "siteName": "Shopee-Catalog",
-  "updatedAt": "26 ธ.ค. 2569 · 23:05 น.",
+  "updatedAt": "26 ธ.ค. 2569 · 23:07 น.",
   "categories": [
     {
       "id": "ev-car",
@@ -32,6 +32,38 @@
     }
   ],
   "products": [
+    {
+      "id": "19962201612",
+      "catId": "home-minimal",
+      "subcat": "ทั่วไป",
+      "title": "ชั้นวางหนังสือการ์ตูนมังงะ 6 ช่อง",
+      "price": 765,
+      "originalPrice": 1250,
+      "sold": 9000,
+      "rating": 4.7,
+      "pinned": false,
+      "voucher": "",
+      "note": "",
+      "image": "https://down-th.img.susercontent.com/file/th-11134207-7ra0k-md5cn3gan9hhf8",
+      "url": "https://shopee.co.th/p-i.47269013.19962201612",
+      "updated": "Sat Dec 26 2026 07:00:00 GMT+0700 (เวลาอินโดจีน)"
+    },
+    {
+      "id": "24600432405",
+      "catId": "home-minimal",
+      "subcat": "ทั่วไป",
+      "title": "[IKEAแท้] TERTIAL เทร์ทิออล โคมไฟโต๊ะทำงานแบบหนีบ (แถมฟรีหลอดไฟLED)",
+      "price": 527,
+      "originalPrice": 1000,
+      "sold": 2000,
+      "rating": 4.9,
+      "pinned": false,
+      "voucher": "",
+      "note": "",
+      "image": "https://down-th.img.susercontent.com/file/th-11134207-7rase-m2fg23cjrnc106",
+      "url": "https://shopee.co.th/p-i.77963485.24600432405",
+      "updated": "Sat Dec 26 2026 07:00:00 GMT+0700 (เวลาอินโดจีน)"
+    },
     {
       "id": "4005411893",
       "catId": "home-minimal",
